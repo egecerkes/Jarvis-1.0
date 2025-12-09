@@ -1,0 +1,51 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2024 Jarvis AI Assistant
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+---
+
+ADDITIONAL TERMS:
+
+1. FREEDOM TO USE: Anyone is free to use, modify, and distribute this software.
+
+2. MODIFICATION REQUIREMENT: If you modify this software, you MUST share your 
+   modifications publicly on GitHub (or similar public repository). You are 
+   required to:
+   - Publish your modified version on a public GitHub repository
+   - Include the original copyright notice and this license
+   - Clearly indicate what changes you made
+   - Make the source code of your modifications available to the public
+
+3. DISTRIBUTION: When you distribute this software (modified or unmodified), 
+   you must:
+   - Include this LICENSE file
+   - Include the original copyright notice
+   - Make the source code available
+   - If modified, publish changes on GitHub as specified above
+
+4. COMMERCIAL USE: Commercial use is permitted, but modifications must still 
+   be shared publicly on GitHub as per requirement #2.
+
+5. NO WARRANTY: This software is provided "as is" without warranty of any kind.
+
+By using, modifying, or distributing this software, you agree to these terms.
+
+---
+
+For the full GNU GPL v3 license text, visit:
+https://www.gnu.org/licenses/gpl-3.0.html
+

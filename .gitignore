@@ -1,0 +1,48 @@
+# Chat history
+chats/
+*.json
+
+# Environment variables and API keys
+.env
+.env.local
+*.key
+*.pem
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# API keys in code (if any hardcoded)
+# Note: Make sure to remove any hardcoded API keys from jarvis.py before committing
+
